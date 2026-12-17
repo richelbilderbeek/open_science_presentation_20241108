@@ -1,5 +1,7 @@
 # open_science_presentation_20241108
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/open_science_presentation_20241108/).
+
 - Title: Open Science and humans being scientists
 - Where: [Open Science Uppsala](https://open-science-uppsala.github.io/open_science_uppsala/content/20241108_richel_bilderbeek/),
   [event page](https://open-science-uppsala.github.io/open_science_uppsala/content/20241108_richel_bilderbeek/)
